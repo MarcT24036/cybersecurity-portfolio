@@ -1,0 +1,487 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Marc-Antoine Trépanier — Cybersecurity and IT professional. Explore my technical skills, security projects and professional experience.">
+
+    <title>Marc-Antoine Trépanier | Cybersecurity Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="#home" class="logo">MAT<span>.</span></a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" data-i18n="nav-about">About</a></li>
+                <li><a href="#projects" data-i18n="nav-projects">Projects</a></li>
+                <li><a href="#skills" data-i18n="nav-skills">Skills</a></li>
+                <li><a href="#experience" data-i18n="nav-experience">Experience</a></li>
+                <li><a href="#contact" data-i18n="nav-contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button type="button" id="language-toggle" class="language-toggle">
+                    FR
+                </button>
+
+                <button type="button" id="menu-toggle" class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-controls="nav-links"
+                    aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section id="home" class="hero container">
+            <!-- Animated network globe -->
+        <div class="hero-globe" aria-hidden="true">
+        <canvas id="network-globe"></canvas>
+        </div>
+            <p class="section-label" data-i18n="hero-label">
+                CYBERSECURITY PORTFOLIO / 2026
+            </p>
+
+            <h1>
+                Marc-Antoine<br>
+                Trépanier<span>.</span>
+            </h1>
+
+            <h2 class="hero-subtitle" data-i18n="hero-title">
+                Cybersecurity & IT Professional
+            </h2>
+
+            <p class="hero-description" data-i18n="hero-description">
+                Passionate about offensive security, infrastructure
+                defense and risk management. Combining hands-on IT
+                experience with specialized cybersecurity training.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary" data-i18n="hero-projects">
+                    Explore my work ↗
+                </a>
+
+                <a href="#contact" class="btn btn-secondary" data-i18n="hero-contact">
+                    Contact me
+                </a>
+            </div>
+
+            <div class="availability">
+                <span class="status-dot"></span>
+                <span data-i18n="availability">
+                    Open to cybersecurity opportunities
+                </span>
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section container">
+
+            <p class="section-label" data-i18n="about-label">
+                01 / PROFILE</p>
+
+            <h2 class="section-title" data-i18n="about-title">
+                About me
+            </h2>
+
+            <div class="about-content">
+
+                <p data-i18n="about-text-1">
+                    I am an IT professional with specialized training
+                    in cybersecurity and hands-on experience in
+                    technical support, infrastructure and security.
+                </p>
+
+                <p data-i18n="about-text-2">
+                    My interests include penetration testing, threat
+                    detection, network security and information
+                    security risk management.
+                </p>
+
+                <p data-i18n="about-text-3">
+                    I am currently seeking an entry-level cybersecurity
+                    position where I can contribute to protecting
+                    organizations while continuing to develop my
+                    technical expertise.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section container">
+
+            <p class="section-label" data-i18n="projects-label">
+                02 / PORTFOLIO</p>
+
+            <h2 class="section-title" data-i18n="projects-title">
+                Selected projects
+            </h2>
+
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <article class="project-card">
+
+                    <p class="project-category" data-i18n="category-pentest">
+                        01 — OFFENSIVE SECURITY
+                    </p>
+
+                    <h3 data-i18n="title-pentest">Penetration Testing Lab</h3>
+
+                    <p data-i18n="project-pentest">
+                        Security assessment of a vulnerable laboratory
+                        environment, including reconnaissance,
+                        vulnerability validation, privilege escalation
+                        and remediation recommendations.
+                    </p>
+
+                    <div class="tags">
+                        <span>Kali Linux</span>
+                        <span>Metasploit</span>
+                        <span>Nmap</span>
+                        <span>CVSS</span>
+                    </div>
+
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+
+                    <p class="project-category" data-i18n="category-network">
+                        02 — NETWORK SECURITY
+                    </p>
+
+                    <h3 data-i18n="title-network">Secure Network Architecture</h3>
+
+                    <p data-i18n="project-network">
+                        Design of a segmented network infrastructure
+                        using VLANs, access control lists and a DMZ
+                        to reduce unauthorized access and lateral movement.
+                    </p>
+
+                    <div class="tags">
+                        <span>Cisco</span>
+                        <span>VLAN</span>
+                        <span>ACL</span>
+                        <span>DMZ</span>
+                    </div>
+
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+
+                    <p class="project-category" data-i18n="category-nmarc">
+                        03 — SECURITY DEVELOPMENT
+                    </p>
+
+                    <h3 data-i18n="title-nmarc">Nmarc Network Scanner</h3>
+
+                    <p data-i18n="project-nmarc">
+                        Python-based network discovery tool supporting
+                        host discovery, TCP port scanning, banner
+                        grabbing and scan result storage.
+                    </p>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Scapy</span>
+                        <span>SQLite</span>
+                        <span>TCP/IP</span>
+                    </div>
+
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card">
+
+                    <p class="project-category" data-i18n="category-ad">
+                        04 — INFRASTRUCTURE
+                    </p>
+
+                    <h3 data-i18n="tilte-ad">Active Directory Infrastructure</h3>
+
+                    <p data-i18n="project-ad">
+                        Deployment of a Windows domain environment
+                        with centralized identity management,
+                        organizational units and access permissions.
+                    </p>
+
+                    <div class="tags">
+                        <span>Windows Server</span>
+                        <span>Active Directory</span>
+                        <span>PowerShell</span>
+                    </div>
+
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card">
+
+                    <p class="project-category" data-i18n="category-risk">
+                        05 — GOVERNANCE & RISK
+                    </p>
+
+                    <h3 data-i18n="title-risk">Information Security Risk Assessment</h3>
+
+                    <p data-i18n="project-risk">
+                        Information security risk analysis based on
+                        ISO standards, including risk identification,
+                        evaluation and treatment recommendations.
+                    </p>
+
+                    <div class="tags">
+                        <span>ISO 27001</span>
+                        <span>ISO 27005</span>
+                        <span>GRC</span>
+                    </div>
+
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card">
+
+                    <p class="project-category" data-i18n="category-backup">
+                        06 — OPERATIONAL RESILIENCE
+                    </p>
+
+                    <h3 data-i18n="title-backup">Backup & Disaster Recovery</h3>
+
+                    <p data-i18n="project-backup">
+                        Backup and restoration testing of a Nextcloud
+                        environment, including recovery validation
+                        and backup strategy optimization.
+                    </p>
+
+                    <div class="tags">
+                        <span>Linux</span>
+                        <span>Nextcloud</span>
+                        <span data-i18n="tag-backup">Backup</span>
+                        <span data-i18n="tag-recovery">Recovery</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Technical Skills -->
+        <section id="skills" class="section container">
+
+            <p class="section-label" data-i18n="skills-label">
+                03 / TECHNICAL STACK</p>
+
+            <h2 class="section-title" data-i18n="skills-title">
+                Technical skills
+            </h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-category">
+                    <h3 data-i18n="skill-offensive">Offensive Security</h3>
+                    <div class="tags">
+                        <span>Kali Linux</span>
+                        <span>Nmap</span>
+                        <span>Metasploit</span>
+                        <span data-i18n="tag-vulnerability">Vulnerability Assessment</span>
+                        <span>OSINT</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-i18n="skill-defensive">Defensive Security</h3>
+                    <div class="tags">
+                        <span>Wireshark</span>
+                        <span data-i18n="tag-firewalls">Firewalls</span>
+                        <span>IDS / IPS</span>
+                        <span data-i18n="tag-siem">SIEM Fundamentals</span>
+                        <span data-i18n="tag-segmentation">Network Segmentation</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-i18n="skill-infrastructure">Systems & Infrastructure</h3>
+                    <div class="tags">
+                        <span>Linux</span>
+                        <span>Windows Server</span>
+                        <span>Active Directory</span>
+                        <span>Docker</span>
+                        <span>VMware</span>
+                        <span>Hyper-V</span>
+                        <span>Cisco</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-i18n="skill-programming">Programming & Automation</h3>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>PowerShell</span>
+                        <span>Bash</span>
+                        <span>SQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Governance & Compliance</h3>
+                    <div class="tags">
+                        <span>ISO 27001</span>
+                        <span>ISO 27002</span>
+                        <span>ISO 27005</span>
+                        <span data-i18n="tag-risk">Risk Assessment</span>
+                        <span>CVSS</span>
+                        <span data-i18n="tag-law25">Quebec Law 25</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section container">
+
+            <p class="section-label" data-i18n="experience-label">
+                04 / EXPERIENCE</p>
+
+            <h2 class="section-title" data-i18n="experience-title">
+                Professional experience
+            </h2>
+
+            <div class="timeline">
+
+                <article class="timeline-item">
+
+                    <div class="timeline-header">
+                        <h3 data-i18n="job-attraction">IT Professional</h3>
+                        <span class="company">Attraction — Montreal</span>
+                    </div>
+
+                    <p data-i18n="experience-attraction">
+                        Technical support, troubleshooting, system
+                        administration and participation in information
+                        security activities within a professional
+                        environment.
+                    </p>
+
+                </article>
+
+                <article class="timeline-item">
+
+                    <div class="timeline-header">
+                        <h3 data-i18n="job-staples">Print & Technology Services</h3>
+                        <span class="company">Staples — Saint-Bruno</span>
+                    </div>
+
+                    <p class="timeline-date" data-i18n="date-staples">
+                        October 2024 — October 2025
+                    </p>
+
+                    <p data-i18n="experience-staples">
+                        Customer support, technical troubleshooting,
+                        specialized equipment operation and handling
+                        of sensitive customer documents.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section container">
+
+            <p class="section-label" data-i18n="education-label">
+                05 / EDUCATION</p>
+
+            <h2 class="section-title" data-i18n="education-title">
+                Education & Certifications
+            </h2>
+
+            <article class="education-card">
+
+                <h3 data-i18n="education-program">Cybersecurity</h3>
+
+                <p class="company" data-i18n="education-school">CDI College</p>
+
+                <p data-i18n="education-description">
+                    Specialized training in network security,
+                    system administration, penetration testing,
+                    cybersecurity operations and risk management.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section container">
+
+            <p class="section-label" data-i18n="contact-label">
+                06 / CONTACT</p>
+
+    <h2 class="contact-title">
+        <span class="contact-heading" data-i18n="contact-title">Let's connect</span><span>.</span>
+    </h2>
+
+            <p data-i18n="contact-description">
+                Open to entry-level cybersecurity opportunities,
+                professional networking and technical collaboration.
+            </p>
+
+            <div class="contact-links">
+                <!-- Add GitHub, LinkedIn and email links here -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer container">
+
+        <p>© 2026 Marc-Antoine Trépanier</p>
+
+        <p data-i18n="footer-text">
+            Designed and developed by me.
+        </p>
+
+        <a href="#home" class="back-to-top" data-i18n="back-to-top">
+            Back to top ↑
+        </a>
+
+    </footer>
+
+    <script src="js/translations.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/globe.js" defer></script>
+</body>
+</html>
